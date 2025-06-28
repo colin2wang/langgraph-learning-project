@@ -4,9 +4,11 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.11"
 dependencies = [
+    "grandalf>=0.8",
     "langchain>=0.3.26",
     "langchain-ollama>=0.3.3",
     "langgraph>=0.5.0",
+    "notebook>=7.4.3",
 ]
 
 [[tool.uv.index]]
